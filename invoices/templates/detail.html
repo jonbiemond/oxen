@@ -50,7 +50,9 @@
     </div>
   </dialog>
 
-  <iframe src="{% url 'invoices:pdf' invoice.pk %}"
-          title="Invoice {{ invoice.number }}"
-          class="min-h-96 w-full flex-1 border border-divider"></iframe>
+  <iframe
+    src="{% url 'invoices:pdf' invoice.pk %}"
+    title="Invoice {{ invoice.number }}"
+    class="min-h-96 w-full flex-1 border border-divider"
+  ></iframe>
 {% endblock content %}

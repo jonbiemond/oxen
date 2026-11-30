@@ -8,9 +8,11 @@
 
   <div class="mt-4 flex max-w-2xl gap-2">
     <input id="setup-link" type="text" readonly value="{{ link }}" aria-label="Setup link" class="flex-1">
-    <button type="button"
-            class="btn-accent"
-            onclick="navigator.clipboard.writeText(document.getElementById('setup-link').value); this.textContent = 'Copied';">
+    <button
+      type="button"
+      class="btn-accent"
+      onclick="navigator.clipboard.writeText(document.getElementById('setup-link').value); this.textContent = 'Copied'"
+    >
       Copy
     </button>
   </div>

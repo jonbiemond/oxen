@@ -3,8 +3,8 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{% block title %}Oxen{% endblock %}</title>
     {% tailwind_css %}
   </head>
@@ -26,7 +26,6 @@
               {% endif %}
               <a href="{% url 'users:account' %}" {% if app == "users" %}aria-current="page"{% endif %}>{{ user }}</a>
             </div>
-
           </div>
         </header>
       {% endblock header %}

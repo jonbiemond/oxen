@@ -10,26 +10,26 @@
         margin: 18mm 18mm 20mm;
 
         @bottom-center {
-          content: "Page " counter(page) " of " counter(pages);
-          font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-          font-size: 9pt;
+          content: 'Page ' counter(page) ' of ' counter(pages);
           color: #222;
+          font-size: 9pt;
+          font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
         }
       }
 
       body {
         margin: 0;
-        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        color: #222;
         font-size: 8.5pt;
         line-height: 1.45;
-        color: #222;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
       }
 
       .top,
       .meta {
         display: flex;
-        justify-content: space-between;
         align-items: flex-start;
+        justify-content: space-between;
       }
 
       .meta {
@@ -55,8 +55,8 @@
       .party .label {
         width: 24mm;
         padding-right: 3mm;
-        text-align: right;
         color: #666;
+        text-align: right;
       }
 
       .party .content {
@@ -66,8 +66,8 @@
       }
 
       .name {
-        font-size: 10.5pt;
         font-weight: bold;
+        font-size: 10.5pt;
       }
 
       .details {
@@ -80,9 +80,9 @@
 
       .facts th {
         padding: 0 8mm 2mm 0;
+        color: #666;
         font-weight: normal;
         text-align: left;
-        color: #666;
       }
 
       .facts td {
@@ -131,9 +131,9 @@
 
       .totals th {
         padding: 1mm 0 1mm 10mm;
+        color: #666;
         font-weight: normal;
         text-align: right;
-        color: #666;
       }
 
       .totals td {
@@ -145,9 +145,9 @@
       .totals .due th,
       .totals .due td {
         padding-top: 4mm;
-        font-size: 12pt;
-        font-weight: bold;
         color: #222;
+        font-weight: bold;
+        font-size: 12pt;
       }
     </style>
   </head>
@@ -163,7 +163,8 @@
           {{ company.address_line_1 }}
           <br>
           {% if company.address_line_2 %}{{ company.address_line_2 }}<br>{% endif %}
-          {{ company.address_postal_code }} {{ company.address_city }}
+          {{ company.address_postal_code }}
+          {{ company.address_city }}
           <br>
           {{ company.get_address_country_display }}
           {% if company.vat_number or company.company_details %}
@@ -207,7 +208,8 @@
           {{ client.address_line_1 }}
           <br>
           {% if client.address_line_2 %}{{ client.address_line_2 }}<br>{% endif %}
-          {{ client.address_postal_code }} {{ client.address_city }}
+          {{ client.address_postal_code }}
+          {{ client.address_city }}
           {% if show_client_country %}<br>{{ client.get_address_country_display }}{% endif %}
           {% if client.vat_number %}<div class="details">VAT: {{ client.vat_number }}</div>{% endif %}
         </div>
