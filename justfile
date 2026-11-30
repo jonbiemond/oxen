@@ -7,11 +7,13 @@ test:
 format:
   uv run ruff format .
   uv run ruff check --fix .
-  uv run djlint --reformat --warn .
+  uv run djangofmt .
+  uv run djangofmt check --fix .
 
 check:
   uv run ruff check . 
-  uv run djlint --lint .
+  uv run djangofmt --check .
+  uv run djangoftm check .
   uv run mypy .
 
 # Sets the version in pyproject.toml, commits it and pushes it with a matching tag, which publishes the release.

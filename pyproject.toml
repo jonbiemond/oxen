@@ -26,8 +26,9 @@ Changelog = "https://github.com/loopwerk/Oxen/releases"
 [dependency-groups]
 dev = [
     "django-stubs[compatible-mypy]>=6.1.2",
-    "djlint>=1.54.0",
+    "djangofmt>=1.2.0",
     "mypy>=2.4.1",
+    "prek>=0.5.12",
     "ruff>=0.17.6",
 ]
 prod = [
@@ -46,13 +47,10 @@ disable_error_code = ["import-untyped"]
 warn_redundant_casts = true
 check_untyped_defs = true
 
-[tool.djlint]
+[tool.djangofmt]
+line-length = 140
+indent-width = 2
 profile = "django"
-max_attribute_length = 140
-max_blank_lines = 1
-max_line_length = 140
-indent = 2
-ignore="H006,H021,H030"
 
 [tool.django-stubs]
 django_settings_module = "config.settings"
