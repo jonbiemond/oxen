@@ -29,11 +29,16 @@ dev = [
     "djangofmt>=1.2.0",
     "mypy>=2.4.1",
     "prek>=0.5.12",
+    "pytest>=9.2.0",
+    "pytest-django>=4.14.0",
     "ruff>=0.17.6",
 ]
 prod = [
     "gunicorn>=27.0.1",
 ]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
 
 [tool.ruff]
 line-length = 120
